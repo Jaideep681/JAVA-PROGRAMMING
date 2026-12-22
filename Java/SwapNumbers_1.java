@@ -1,0 +1,15 @@
+public class SwapNumbers_1{ /*Without user input */
+    public static void main(String[] args) {
+        int a=10;
+        int b=20;
+        System.out.println("Before Swap: \n");
+        System.out.println("a: "+a);
+        System.out.println("b: "+b);
+        a=a+b;
+        b=a-b;
+        a=a-b;
+        System.out.println("After Swap: \n");
+        System.out.println("a: "+a);
+        System.out.println("b: "+b);
+    }
+}
